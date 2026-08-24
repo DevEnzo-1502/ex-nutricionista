@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta nutricional especializada. Ambiente 100% acessível, inclusivo e preparado para você. Agende seu horário!">
+  <title>Dra. [Nome] | Nutrição Personalizada e Inclusiva</title>
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Dra. [Nome] <span>Nutrição</span></a>
+      <nav class="nav-menu">
+        <a href="#diferenciais">Estrutura</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <!-- Scroll suave para o formulário -->
+        <a href="#agendamento" class="btn btn-primary nav-btn">Agendar Consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Empresa de Empreendedoras • Atendimento Inclusivo</span>
+      <h1>Saúde e nutrição sob medida em um espaço feito para você</h1>
+      <p>Um consultório acolhedor, totalmente acessível, focado na sua saúde, bem-estar e autonomia alimentar.</p>
+      <div class="hero-buttons">
+        <!-- Redirecionamento direto para o WhatsApp via JS -->
+        <a id="btnHeroWhatsapp" href="#" class="btn btn-primary btn-large">Marcar Minha Consulta</a>
+        <a href="#diferenciais" class="btn btn-secondary btn-large">Conhecer o Espaço</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 1: Estrutura e Comodidades -->
+  <section id="diferenciais" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Estrutura e Comodidades</h2>
+      <p class="section-subtitle">Pensamos em cada detalhe para oferecer uma experiência confortável, acessível e inclusiva.</p>
+
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=600&q=80" alt="Consultório nutricional moderno e acessível">
+          </div>
+          <div class="card-content">
+            <h3>Acessibilidade Total</h3>
+            <ul>
+              <li>Assento com acessibilidade para cadeirantes</li>
+              <li>Banheiro com acessibilidade adaptada</li>
+              <li>Estacionamento com vaga para cadeirantes</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80" alt="Espaço acolhedor e sala de amamentação">
+          </div>
+          <div class="card-content">
+            <h3>Inclusão & Acolhimento</h3>
+            <ul>
+              <li>Empresa fundada por empreendedoras</li>
+              <li>Banheiro de gênero neutro</li>
+              <li>Sala de amamentação privativa</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Fachada do prédio comercial e estacionamento">
+          </div>
+          <div class="card-content">
+            <h3>Estacionamento</h3>
+            <ul>
+              <li>Estacionamento no local</li>
+              <li>Opções de coberto e descoberto (pago)</li>
+              <li>Estacionamento pago na rua</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Instalações modernas e limpas">
+          </div>
+          <div class="card-content">
+            <h3>Facilidade de Pagamento</h3>
+            <ul>
+              <li>Cartão de crédito</li>
+              <li>Cartão de débito</li>
+              <li>Atendimento com hora marcada</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 2: Como Funciona a Consulta -->
+  <section id="como-funciona" class="section">
+    <div class="container">
+      <h2 class="section-title">Como Funciona a Consulta</h2>
+      <p class="section-subtitle">O caminho simples e humanizado para você alcançar seus objetivos sem neuras.</p>
+
+      <div class="process-grid">
+        <!-- Passo 1 -->
+        <div class="process-card">
+          <span class="process-number" aria-hidden="true">1</span>
+          <div class="process-icon-wrapper">
+            <svg class="process-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Prontuário com Coração -->
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <path d="M12 13a2.3 2.3 0 0 0-3.3 0 2.3 2.3 0 0 0 0 3.3l3.3 3.3 3.3-3.3a2.3 2.3 0 0 0 0-3.3 2.3 2.3 0 0 0-3.3 0z"></path>
+            </svg>
+          </div>
+          <h3>Avaliação Inicial</h3>
+          <p>Conversa profunda sobre sua rotina, histórico de saúde, exames de laboratório e preferências. Aqui, eu entendo quem é você antes de propor qualquer mudança.</p>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="process-card">
+          <span class="process-number" aria-hidden="true">2</span>
+          <div class="process-icon-wrapper">
+            <svg class="process-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Maçã Minimalista -->
+              <path d="M12 20.5C6.5 20.5 4 16 4 11.5C4 7.5 7 5 9.5 5C11.2 5 12 6 12 6C12 6 12.8 5 14.5 5C17 5 20 7.5 20 11.5C20 16 17.5 20.5 12 20.5Z"></path>
+              <path d="M12 5V3C12 3 13.5 1.5 15.5 2"></path>
+            </svg>
+          </div>
+          <h3>Plano Individualizado</h3>
+          <p>Montagem de um planejamento alimentar exclusivo, realista e prazeroso. Nada de fórmulas prontas, alimentos caros ou restrições extremas.</p>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="process-card">
+          <span class="process-number" aria-hidden="true">3</span>
+          <div class="process-icon-wrapper">
+            <svg class="process-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Setas de Ciclo Contínuo -->
+              <path d="M21.5 2v6h-6"></path>
+              <path d="M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+            </svg>
+          </div>
+          <h3>Acompanhamento Contínuo</h3>
+          <p>Suporte direto via WhatsApp para tirar dúvidas entre as consultas, ajustes constantes na rota e celebração de cada pequena conquista.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 3: Depoimentos -->
+  <section id="depoimentos" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">O que dizem nossos pacientes</h2>
+      <p class="section-subtitle">Histórias reais de quem transformou a saúde e o bem-estar no nosso consultório.</p>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="rating">★★★★★</div>
+          <p class="testimonial-text">"O atendimento é impecável! O consultório é extremamente acessível e inclusivo. O plano alimentar realmente se encaixou na minha rotina sem sofrimento."</p>
+          <div class="author-box">
+            <div class="avatar">MC</div>
+            <div class="author-info">
+              <h4>Mariana Costa</h4>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="rating">★★★★★</div>
+          <p class="testimonial-text">"Estrutura nota 10 com estacionamento fácil e banheiro neutro. Além do acolhimento incrível, o acompanhamento contínuo fez toda a diferença!"</p>
+          <div class="author-box">
+            <div class="avatar">RS</div>
+            <div class="author-info">
+              <h4>Rafael Silva</h4>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="rating">★★★★★</div>
+          <p class="testimonial-text">"Como mãe, ter a sala de amamentação privativa fez toda diferença para mim. Atendimento super humano e focado nas minhas necessidades reais."</p>
+          <div class="author-box">
+            <div class="avatar">FO</div>
+            <div class="author-info">
+              <h4>Fernanda Oliveira</h4>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção 4: Redesenho da Seção de Contato / Agendamento (2 Colunas) -->
+  <section id="agendamento" class="section">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Coluna Esquerda: Formulário Otimizado -->
+        <div class="form-wrapper">
+          <h2 class="contact-title">Agende sua Consulta</h2>
+          <p class="contact-subtitle">Preencha os dados abaixo para iniciar seu atendimento personalizado via WhatsApp.</p>
+
+          <form id="consultForm" class="appointment-form">
+            <div class="form-group">
+              <label for="name">Nome Completo</label>
+              <input type="text" id="name" required placeholder="Ex: Maria Oliveira">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">WhatsApp / Telefone</label>
+              <input type="tel" id="phone" required placeholder="(00) 00000-0000" maxlength="15">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-large btn-whatsapp">
+              <svg class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                <path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+              </svg>
+              <span>Iniciar Atendimento no WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Coluna Direita: Informações Importantes (Atualizada) -->
+        <div class="info-wrapper">
+          <h3>Informações Importantes</h3>
+          
+          <!-- Item 1: Horário -->
+          <div class="info-item">
+            <svg class="info-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Ícone de Relógio Line Icon -->
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <div>
+              <strong>Horário de Atendimento</strong>
+              <p>Segunda a Sexta, das 08h às 18h.</p>
+            </div>
+          </div>
+
+          <!-- Item 2: Endereço -->
+          <div class="info-item">
+            <svg class="info-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Ícone Pin de Mapa Line Icon -->
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+              <strong>Endereço do Consultório</strong>
+              <p>Prédio Comercial [Nome do Edifício], Sala X.</p>
+            </div>
+          </div>
+
+          <!-- Item 3: Suporte -->
+          <div class="info-item">
+            <svg class="info-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <!-- Ícone Envelope Line Icon -->
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <div>
+              <strong>Canal de Suporte</strong>
+              <p><a href="mailto:contato@nomedoutora.com.br">contato@[nomedoutora].com.br</a></p>
+            </div>
+          </div>
+        </div>
+  </section>
+
+  <!-- Footer Simplificado -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-copyright">
+        &copy; 2026 Dra. [Nome Completo] • Nutricionista CRN-[X/XXXXX] • Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
